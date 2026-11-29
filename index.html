@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manojkumar Marathi M. — Front &amp; Back-End Developer</title>
+    <meta name="description" content="Portfolio of Manojkumar Marathi M., a Front & Back-End Developer and Computer Engineering diploma student from Surat, Gujarat. Web development, UI/UX design, data analysis.">
+    <meta name="author" content="Manojkumar Marathi M.">
+    <meta name="theme-color" content="#040912">
+
+    <!-- Open Graph (preview card when the link is shared) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Manojkumar Marathi M. — Front & Back-End Developer">
+    <meta property="og:description" content="Web development, UI/UX design and data analysis. Diploma in Computer Engineering, Surat, Gujarat.">
+    <meta property="og:image" content="images/portrait.jpg">
+
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+    <!-- Fonts: Sora (headings) + Inter (body) + JetBrains Mono (labels) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Preloader (pure CSS — fades out automatically) -->
+    <div class="preloader" aria-hidden="true"><span class="grad-text">manoj.dev</span></div>
+
+    <!-- Scroll progress bar -->
+    <div class="progress-bar" aria-hidden="true"></div>
+
+    <!-- Ambient background: grid + aurora + film grain -->
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="aurora" aria-hidden="true"></div>
+    <div class="noise" aria-hidden="true"></div>
+
+    <!-- Cursor glow (desktop only, enabled by JS) -->
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <!-- ================= HEADER ================= -->
+    <header class="header">
+        <div class="container header-inner">
+            <a href="#home" class="logo" aria-label="Back to home">manoj<span class="grad-text">.</span>dev</a>
+
+            <nav class="navbar" id="navbar" aria-label="Main navigation">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#journey" class="nav-link">Journey</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle light / dark theme" title="Toggle theme">
+                    <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+                    <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </button>
+                <button class="menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="navbar">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ================= HERO ================= -->
+        <section class="hero" id="home">
+            <div class="container hero-inner">
+                <div class="hero-content">
+                    <span class="pill reveal" data-reveal>
+                        <span class="pulse-dot" aria-hidden="true"></span>
+                        Open to internships &amp; opportunities
+                    </span>
+
+                    <h1 class="reveal" data-reveal style="--d:.08s">
+                        Hi, I'm <span class="grad-text">Manojkumar<br>Marathi&nbsp;M.</span>
+                    </h1>
+
+                    <p class="hero-role reveal" data-reveal style="--d:.16s">
+                        <span id="typewriter"></span><span class="caret" aria-hidden="true"></span>
+                    </p>
+
+                    <p class="hero-desc reveal" data-reveal style="--d:.24s">
+                        A dedicated, self-assured developer from Surat, Gujarat — always hunting for the
+                        next skill to learn. I put my knowledge in <strong>web development</strong>,
+                        <strong>graphic design</strong> and <strong>data analysis</strong> to work, with a
+                        solid side of video editing.
+                    </p>
+
+                    <div class="hero-btns reveal" data-reveal style="--d:.32s">
+                        <a href="#projects" class="btn btn-primary">
+                            View My Work
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                        </a>
+                        <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+                    </div>
+
+                    <div class="hero-socials reveal" data-reveal style="--d:.4s">
+                        <a href="https://github.com/smpd131141510" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.35.78 1.05.78 2.12 0 1.53-.01 2.76-.01 3.14 0 .31.21.67.8.56A11.52 11.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                        </a>
+                        <a href="https://www.linkedin.com/in/manoj-marathi-smpd131141510/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.55C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.72C24 .77 23.2 0 22.22 0z"/></svg>
+                        </a>
+                        <a href="https://x.com/manojmarathi153" target="_blank" rel="noopener" aria-label="X (Twitter)" title="X (Twitter)">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.41l-5.8-7.58-6.64 7.58H.47l8.6-9.83L0 1.15h7.59l5.24 6.93 6.07-6.93zm-1.29 19.5h2.04L6.48 3.24H4.3l13.31 17.41z"/></svg>
+                        </a>
+                        <a href="https://www.instagram.com/_131141510_m3/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>
+                        </a>
+                        <a href="https://www.facebook.com/profile.php?id=100095156960098" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.09 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.7 4.53-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.95.93-1.95 1.89v2.26h3.32l-.53 3.49h-2.79V24C19.61 23.09 24 18.1 24 12.07z"/></svg>
+                        </a>
+                        <a href="https://www.youtube.com/@manojmarathi2361" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.51 3.55 12 3.55 12 3.55s-7.51 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.87.5 9.38.5 9.38.5s7.51 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"/></svg>
+                        </a>
+                    </div>
+
+                    <div class="hero-stats reveal" data-reveal style="--d:.48s">
+                        <div class="stat">
+                            <span class="stat-num"><span class="count" data-count="2" data-decimals="0">0</span>+</span>
+                            <span class="stat-label">Internships</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-num"><span class="count" data-count="8.36" data-decimals="2">0</span></span>
+                            <span class="stat-label">Diploma CGPA</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-num"><span class="count" data-count="91.42" data-decimals="2">0</span></span>
+                            <span class="stat-label">10th Percentile Rank</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual reveal" data-reveal style="--d:.25s">
+                    <div class="portrait-ring" aria-hidden="true"></div>
+                    <div class="portrait-frame">
+                        <img src="images/portrait.jpg" alt="Portrait of Manojkumar Marathi" width="440" height="452" fetchpriority="high">
+                    </div>
+                    <span class="float-chip chip-1"><span class="chip-dot" aria-hidden="true"></span>HTML &amp; CSS</span>
+                    <span class="float-chip chip-2"><span class="chip-dot" aria-hidden="true"></span>JavaScript</span>
+                    <span class="float-chip chip-4"><span class="chip-dot" aria-hidden="true"></span>PHP + MySQL</span>
+                    <div class="code-card" aria-hidden="true">
+                        <div class="code-dots"><i></i><i></i><i></i></div>
+<pre><span class="tok-k">const</span> manoj = {
+  role: <span class="tok-s">"Full-Stack Dev"</span>,
+  city: <span class="tok-s">"Surat, IN"</span>,
+  cgpa: <span class="tok-b">8.36</span>,
+  hireable: <span class="tok-p">true</span>
+};</pre>
+                    </div>
+                </div>
+            </div>
+
+            <a href="#about" class="scroll-down" aria-label="Scroll to about section">
+                <span class="mouse" aria-hidden="true"><span class="wheel"></span></span>
+                <span class="scroll-txt">scroll</span>
+            </a>
+        </section>
+
+        <!-- Marquee strip -->
+        <div class="marquee" aria-hidden="true">
+            <div class="marquee-track">
+                <div class="marquee-group">
+                    <span>Web Development</span><span class="star">✦</span>
+                    <span>UI/UX Design</span><span class="star">✦</span>
+                    <span>Python</span><span class="star">✦</span>
+                    <span>PHP &amp; MySQL</span><span class="star">✦</span>
+                    <span>Graphic Design</span><span class="star">✦</span>
+                    <span>Video Editing</span><span class="star">✦</span>
+                    <span>Data Analysis</span><span class="star">✦</span>
+                    <span>Responsive Design</span><span class="star">✦</span>
+                </div>
+                <div class="marquee-group">
+                    <span>Web Development</span><span class="star">✦</span>
+                    <span>UI/UX Design</span><span class="star">✦</span>
+                    <span>Python</span><span class="star">✦</span>
+                    <span>PHP &amp; MySQL</span><span class="star">✦</span>
+                    <span>Graphic Design</span><span class="star">✦</span>
+                    <span>Video Editing</span><span class="star">✦</span>
+                    <span>Data Analysis</span><span class="star">✦</span>
+                    <span>Responsive Design</span><span class="star">✦</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ================= ABOUT ================= -->
+        <section class="section about" id="about">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-label reveal" data-reveal>01 · Who I am</span>
+                    <h2 class="section-title reveal" data-reveal style="--d:.08s">About <span class="grad-text">Me</span></h2>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-photo reveal" data-reveal>
+                        <div class="photo-card" data-tilt>
+                            <img src="images/portrait.jpg" alt="Manojkumar Marathi" width="440" height="452" loading="lazy">
+                        </div>
+                        <div class="photo-badge">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg>
+                            <span>Diploma in<br>Computer Engineering</span>
+                        </div>
+                    </div>
+
+                    <div class="about-body">
+                        <h3 class="reveal" data-reveal>Hi there! Glad to see you here. 👋</h3>
+                        <p class="reveal" data-reveal style="--d:.08s">
+                            I'm Manojkumar — a technology fanatic and a diploma student in the Department of
+                            Computer Science &amp; Engineering at <strong>Tapi Diploma Engineering College</strong>,
+                            Surat, Gujarat. I'm the kind of person who genuinely enjoys the learning curve:
+                            new tools, new frameworks, new problems to break down.
+                        </p>
+                        <p class="reveal" data-reveal style="--d:.16s">
+                            My focus is <strong>front-end &amp; back-end development</strong>, with real internship
+                            experience building responsive pages, admin systems and multilingual features using
+                            HTML/CSS, JavaScript, PHP and MySQL. Beyond code, I'm into graphic design,
+                            data analysis and video editing — the mix that helps me ship things that work
+                            <em>and</em> look good.
+                        </p>
+
+                        <ul class="facts reveal" data-reveal style="--d:.24s">
+                            <li>
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                                <span><strong>Location</strong>Surat, Gujarat, India</span>
+                            </li>
+                            <li>
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg>
+                                <span><strong>College</strong>Tapi Diploma Engineering College</span>
+                            </li>
+                            <li>
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+                                <span><strong>Diploma</strong>2020 – 2025 · CGPA 8.36</span>
+                            </li>
+                            <li>
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>
+                                <span><strong>Interests</strong>Web Dev · Design · Data · Video</span>
+                            </li>
+                        </ul>
+
+                        <div class="hero-btns reveal" data-reveal style="--d:.32s">
+                            <a href="#contact" class="btn btn-primary">
+                                Contact Me
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                            </a>
+                            <a href="https://github.com/smpd131141510" target="_blank" rel="noopener" class="btn btn-ghost">My GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= JOURNEY ================= -->
+        <section class="section journey" id="journey">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-label reveal" data-reveal>02 · Where I've been</span>
+                    <h2 class="section-title reveal" data-reveal style="--d:.08s">My <span class="grad-text">Journey</span></h2>
+                </div>
+
+                <div class="journey-grid">
+                    <!-- Education column -->
+                    <div class="timeline-col">
+                        <h3 class="timeline-title reveal" data-reveal>
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg>
+                            Education
+                        </h3>
+
+                        <div class="timeline">
+                            <article class="timeline-item reveal" data-reveal>
+                                <div class="tl-card beam spotlight">
+                                    <span class="tl-year">
+                                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+                                        2012 – 2020
+                                    </span>
+                                    <h4>Vatsalya Dham Secondary School</h4>
+                                    <p>Studied up to 10th grade and scored a <strong>91.42 percentile rank</strong>. During school I also took on leadership responsibilities under the principal's guidance.</p>
+                                </div>
+                            </article>
+
+                            <article class="timeline-item reveal" data-reveal style="--d:.12s">
+                                <div class="tl-card beam spotlight">
+                                    <span class="tl-year">
+                                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+                                        2020 – 2025
+                                    </span>
+                                    <h4>Diploma in Computer Engineering</h4>
+                                    <p class="tl-org">Tapi Diploma Engineering College · Surat, Gujarat</p>
+                                    <p>Pursuing Computer Engineering with a <strong>CGPA of 8.36</strong>. Certified under <strong>Pradhan Mantri Kaushal Vikas Yojana (PMKVY)</strong>.</p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- Experience column -->
+                    <div class="timeline-col">
+                        <h3 class="timeline-title reveal" data-reveal>
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+                            Experience
+                        </h3>
+
+                        <div class="timeline">
+                            <article class="timeline-item reveal" data-reveal>
+                                <div class="tl-card beam spotlight">
+                                    <span class="tl-year">
+                                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+                                        Jun 27, 2024 – Aug 3, 2024
+                                    </span>
+                                    <h4>Web Developer &amp; Designer</h4>
+                                    <p class="tl-org">Navsarjan · Xavier's Cell for Human Development</p>
+                                    <ul class="tl-points">
+                                        <li>Contributed to the website's UI/UX design</li>
+                                        <li>Assisted in building responsive web pages</li>
+                                        <li>Supported backend integration</li>
+                                    </ul>
+                                </div>
+                            </article>
+
+                            <article class="timeline-item reveal" data-reveal style="--d:.12s">
+                                <div class="tl-card beam spotlight">
+                                    <span class="tl-year">
+                                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+                                        Aug 10, 2023 – Aug 23, 2023
+                                    </span>
+                                    <h4>Web Developer &amp; Designer</h4>
+                                    <p class="tl-org">Morsy Multimedia &amp; Education</p>
+                                    <ul class="tl-points">
+                                        <li>Developed a Student Management System with database integration</li>
+                                        <li>Worked on backend logic and multilingual features using PHP &amp; MySQL</li>
+                                        <li>Designed front-end interfaces with HTML/CSS</li>
+                                    </ul>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SKILLS ================= -->
+        <section class="section skills" id="skills">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-label reveal" data-reveal>03 · What I work with</span>
+                    <h2 class="section-title reveal" data-reveal style="--d:.08s">My <span class="grad-text">Skills</span></h2>
+                </div>
+
+                <div class="skills-grid">
+                    <div class="skill-card beam spotlight reveal" data-reveal>
+                        <h3 class="skill-title">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>
+                            Coding Skills
+                        </h3>
+                        <div class="progress" data-progress>
+                            <div class="progress-head"><span>HTML</span><b>65%</b></div>
+                            <div class="bar"><span class="bar-fill" style="--w:65%"></span></div>
+                        </div>
+                        <div class="progress" data-progress>
+                            <div class="progress-head"><span>CSS</span><b>45%</b></div>
+                            <div class="bar"><span class="bar-fill" style="--w:45%"></span></div>
+                        </div>
+                        <div class="progress" data-progress>
+                            <div class="progress-head"><span>JavaScript</span><b>35%</b></div>
+                            <div class="bar"><span class="bar-fill" style="--w:35%"></span></div>
+                        </div>
+                        <div class="progress" data-progress>
+                            <div class="progress-head"><span>Python</span><b>55%</b></div>
+                            <div class="bar"><span class="bar-fill" style="--w:55%"></span></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-card beam spotlight reveal" data-reveal style="--d:.12s">
+                        <h3 class="skill-title">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4L12 14.4 7.2 16.9l.9-5.4L4.2 7.7l5.4-.8z"/></svg>
+                            Professional Skills
+                        </h3>
+                        <div class="progress" data-progress>
+                            <div class="progress-head"><span>Web Design</span><b>75%</b></div>
+                            <div class="bar"><span class="bar-fill" style="--w:75%"></span></div>
+                        </div>
+                        <div class="progress" data-progress>
+                            <div class="progress-head"><span>Web Development</span><b>67%</b></div>
+                            <div class="bar"><span class="bar-fill" style="--w:67%"></span></div>
+                        </div>
+                        <div class="progress" data-progress>
+                            <div class="progress-head"><span>Data Analysis</span><b>55%</b></div>
+                            <div class="bar"><span class="bar-fill" style="--w:55%"></span></div>
+                        </div>
+                        <div class="progress" data-progress>
+                            <div class="progress-head"><span>Leadership</span><b>85%</b></div>
+                            <div class="bar"><span class="bar-fill" style="--w:85%"></span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="stack reveal" data-reveal>
+                    <h3 class="stack-title">Tools &amp; Technologies I use</h3>
+                    <ul class="stack-chips">
+                        <li><span class="chip-dot" aria-hidden="true"></span>HTML5</li>
+                        <li><span class="chip-dot" aria-hidden="true"></span>CSS3</li>
+                        <li><span class="chip-dot" aria-hidden="true"></span>JavaScript</li>
+                        <li><span class="chip-dot" aria-hidden="true"></span>Python</li>
+                        <li><span class="chip-dot" aria-hidden="true"></span>PHP</li>
+                        <li><span class="chip-dot" aria-hidden="true"></span>MySQL</li>
+                        <li><span class="chip-dot" aria-hidden="true"></span>Git &amp; GitHub</li>
+                        <li><span class="chip-dot" aria-hidden="true"></span>Responsive Design</li>
+                        <li><span class="chip-dot" aria-hidden="true"></span>Graphic Design</li>
+                        <li><span class="chip-dot" aria-hidden="true"></span>Video Editing</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= PROJECTS ================= -->
+        <section class="section projects" id="projects">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-label reveal" data-reveal>04 · What I've built</span>
+                    <h2 class="section-title reveal" data-reveal style="--d:.08s">Featured <span class="grad-text">Work</span></h2>
+                </div>
+
+                <div class="projects-grid">
+                    <article class="project-card beam spotlight reveal" data-reveal>
+                        <div class="project-cover cover-1">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>
+                        </div>
+                        <h3>Student Management System</h3>
+                        <span class="project-kind">Full-Stack · Internship Project</span>
+                        <p>A complete student records system built during my internship at Morsy Multimedia &amp; Education — database integration, backend logic and multilingual support, with clean HTML/CSS interfaces.</p>
+                        <ul class="tags">
+                            <li>PHP</li><li>MySQL</li><li>HTML/CSS</li><li>Multilingual</li>
+                        </ul>
+                    </article>
+
+                    <article class="project-card beam spotlight reveal" data-reveal style="--d:.1s">
+                        <div class="project-cover cover-2">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+                        </div>
+                        <h3>Navsarjan Website</h3>
+                        <span class="project-kind">UI/UX · Responsive Web</span>
+                        <p>Website design and development support for Navsarjan — Xavier's Cell for Human Development. Designed the UI/UX, built responsive pages and assisted with backend integration.</p>
+                        <ul class="tags">
+                            <li>UI/UX</li><li>Responsive Design</li><li>Web Development</li>
+                        </ul>
+                    </article>
+
+                    <article class="project-card project-more beam spotlight reveal" data-reveal style="--d:.2s">
+                        <div class="project-cover cover-3">
+                            <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.35.78 1.05.78 2.12 0 1.53-.01 2.76-.01 3.14 0 .31.21.67.8.56A11.52 11.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                        </div>
+                        <h3>More on GitHub</h3>
+                        <span class="project-kind">Open Source · Practice</span>
+                        <p>Experiments, coursework and practice projects live on my GitHub. Explore the repos to see how I work and what I'm learning right now.</p>
+                        <a class="project-link" href="https://github.com/smpd131141510" target="_blank" rel="noopener">
+                            Visit my profile
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= CONTACT ================= -->
+        <section class="section contact" id="contact">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-label reveal" data-reveal>05 · Say hello</span>
+                    <h2 class="section-title reveal" data-reveal style="--d:.08s">Contact <span class="grad-text">Me</span></h2>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h3 class="reveal" data-reveal>Let's build something together.</h3>
+                        <p class="reveal" data-reveal style="--d:.08s">
+                            Looking for an internship, a freelance build or a collaboration? My inbox and
+                            socials are always open — whether it's a project idea, feedback on my work,
+                            or just a hello. I'll get back to you as soon as I can.
+                        </p>
+
+                        <ul class="contact-socials reveal" data-reveal style="--d:.16s">
+                            <li>
+                                <a href="https://www.linkedin.com/in/manoj-marathi-smpd131141510/" target="_blank" rel="noopener">
+                                    <span class="cs-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.55C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.72C24 .77 23.2 0 22.22 0z"/></svg></span>
+                                    <span class="cs-text"><strong>LinkedIn</strong><small>Fastest way to reach me</small></span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://github.com/smpd131141510" target="_blank" rel="noopener">
+                                    <span class="cs-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.35.78 1.05.78 2.12 0 1.53-.01 2.76-.01 3.14 0 .31.21.67.8.56A11.52 11.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg></span>
+                                    <span class="cs-text"><strong>GitHub</strong><small>@smpd131141510</small></span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://www.instagram.com/_131141510_m3/" target="_blank" rel="noopener">
+                                    <span class="cs-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg></span>
+                                    <span class="cs-text"><strong>Instagram</strong><small>@_131141510_m3</small></span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://www.youtube.com/@manojmarathi2361" target="_blank" rel="noopener">
+                                    <span class="cs-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.51 3.55 12 3.55 12 3.55s-7.51 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.87.5 9.38.5 9.38.5s7.51 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"/></svg></span>
+                                    <span class="cs-text"><strong>YouTube</strong><small>@manojmarathi2361</small></span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://x.com/manojmarathi153" target="_blank" rel="noopener">
+                                    <span class="cs-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.41l-5.8-7.58-6.64 7.58H.47l8.6-9.83L0 1.15h7.59l5.24 6.93 6.07-6.93zm-1.29 19.5h2.04L6.48 3.24H4.3l13.31 17.41z"/></svg></span>
+                                    <span class="cs-text"><strong>X / Twitter</strong><small>@manojmarathi153</small></span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://www.facebook.com/profile.php?id=100095156960098" target="_blank" rel="noopener">
+                                    <span class="cs-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.09 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.7 4.53-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.95.93-1.95 1.89v2.26h3.32l-.53 3.49h-2.79V24C19.61 23.09 24 18.1 24 12.07z"/></svg></span>
+                                    <span class="cs-text"><strong>Facebook</strong><small>Manojkumar Marathi</small></span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <form class="contact-form beam reveal" id="contact-form" data-reveal style="--d:.12s" novalidate>
+                        <div class="form-row">
+                            <div class="field">
+                                <label for="f-name">Full Name</label>
+                                <input type="text" id="f-name" name="name" placeholder="Your name" required>
+                            </div>
+                            <div class="field">
+                                <label for="f-email">Email</label>
+                                <input type="email" id="f-email" name="email" placeholder="you@example.com" required>
+                            </div>
+                        </div>
+                        <div class="field">
+                            <label for="f-subject">Subject</label>
+                            <input type="text" id="f-subject" name="subject" placeholder="What is this about?" required>
+                        </div>
+                        <div class="field">
+                            <label for="f-message">Message</label>
+                            <textarea id="f-message" name="message" rows="6" placeholder="Tell me about your project or idea..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-wide">
+                            Send Message
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+                        </button>
+                        <p class="form-note" id="form-note">Submitting opens your email app with the message pre-filled.</p>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="footer-watermark" aria-hidden="true">MANOJ</div>
+        <div class="container footer-inner">
+            <a href="#home" class="logo">manoj<span class="grad-text">.</span>dev</a>
+            <p class="footer-text">© <span id="year">2026</span> · Designed &amp; built by <strong>Manojkumar Marathi M.</strong> · All rights reserved</p>
+            <div class="footer-links">
+                <a href="#about">About</a>
+                <a href="#journey">Journey</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top -->
+    <button class="to-top" id="to-top" aria-label="Back to top">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg>
+    </button>
+
+    <!-- Toast notification -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
